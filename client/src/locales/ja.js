@@ -4,6 +4,7 @@ export default {
     overview: '概要',
     inventory: '在庫',
     orders: '注文',
+    restocking: '再入荷',
     finance: '財務',
     demandForecast: '需要予測',
     companyName: '触媒コンポーネンツ',
@@ -112,6 +113,17 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: '提出された再入荷注文',
+    noSubmittedOrders: 'まだ再入荷注文は提出されていません',
+    submittedTable: {
+      orderNumber: '注文番号',
+      items: '品目',
+      totalCost: '合計コスト',
+      leadTime: '配達リードタイム',
+      orderDate: '注文日',
+      expectedDelivery: '予定配達日',
+      status: 'ステータス'
+    },
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -127,6 +139,31 @@ export default {
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: '再入荷',
+    description: '予算を設定し、需要予測に基づいて品目を再入荷します',
+    budgetLabel: '利用可能な予算',
+    recommended: '推奨品目',
+    noRecommendations: '予算を増やすと再入荷の推奨品目が表示されます',
+    totalCost: '合計コスト',
+    remainingBudget: '残りの予算',
+    placeOrder: '注文する',
+    placingOrder: '注文処理中...',
+    orderSuccess: '再入荷注文が送信されました。注文タブで確認してください。',
+    orderError: '再入荷注文の送信に失敗しました',
+    table: {
+      sku: 'SKU',
+      itemName: '品目名',
+      trend: 'トレンド',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    },
+    days: '{count}日'
   },
 
   // Finance/Spending
