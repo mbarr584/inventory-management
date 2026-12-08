@@ -3,7 +3,7 @@ import { ref } from "vue";
 const KEY = "theme";
 const stored =
   typeof localStorage !== "undefined" ? localStorage.getItem(KEY) : null;
-const theme = ref(stored === "dark" ? "dark" : "light");
+const theme = ref(stored === "light" ? "light" : "dark");
 
 const apply = () =>
   document.documentElement.setAttribute("data-theme", theme.value);

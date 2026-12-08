@@ -244,15 +244,15 @@ export default {
 }
 
 .increasing-card {
-  border-left: 4px solid #10b981;
+  border-left: 4px solid var(--c-success);
 }
 
 .stable-card {
-  border-left: 4px solid #3b82f6;
+  border-left: 4px solid var(--accent);
 }
 
 .decreasing-card {
-  border-left: 4px solid #ef4444;
+  border-left: 4px solid var(--c-danger);
 }
 
 .trend-header {
@@ -277,18 +277,18 @@ export default {
 }
 
 .increasing-card .trend-icon {
-  background: #d1fae5;
-  color: #059669;
+  background: var(--success-bg);
+  color: var(--c-success);
 }
 
 .stable-card .trend-icon {
-  background: #dbeafe;
-  color: #2563eb;
+  background: var(--info-bg);
+  color: var(--c-info);
 }
 
 .decreasing-card .trend-icon {
-  background: #fee2e2;
-  color: #dc2626;
+  background: var(--danger-bg);
+  color: var(--c-danger);
 }
 
 .trend-label {
@@ -344,15 +344,15 @@ export default {
 }
 
 .increasing-card .item-change {
-  color: #059669;
+  color: var(--c-success);
 }
 
 .stable-card .item-change {
-  color: #3b82f6;
+  color: var(--c-info);
 }
 
 .decreasing-card .item-change {
-  color: #dc2626;
+  color: var(--c-danger);
 }
 
 .item-change.neutral {

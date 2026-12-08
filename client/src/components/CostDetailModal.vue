@@ -156,7 +156,7 @@ const close = () => {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(3, 7, 20, 0.7);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -257,8 +257,8 @@ const close = () => {
 }
 
 .cost-item.procurement {
-  border-color: #93c5fd;
-  background: #eff6ff;
+  border-color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .cost-item.operational {
@@ -273,7 +273,7 @@ const close = () => {
 
 .cost-item.overhead {
   border-color: #fcd34d;
-  background: #fffbeb;
+  background: var(--warning-bg);
 }
 
 .cost-header {
@@ -294,7 +294,8 @@ const close = () => {
 }
 
 .cost-item.procurement .cost-icon {
-  background: #3b82f6;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   color: white;
 }
 

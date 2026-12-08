@@ -181,7 +181,7 @@ const getSummaryCardClass = () => {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(3, 7, 20, 0.7);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -301,18 +301,18 @@ const getSummaryCardClass = () => {
 }
 
 .stock-badge.success {
-  background: #d1fae5;
-  color: #065f46;
+  background: var(--success-bg);
+  color: var(--c-success);
 }
 
 .stock-badge.warning {
-  background: #fed7aa;
-  color: #92400e;
+  background: var(--warning-bg);
+  color: var(--c-warning);
 }
 
 .stock-badge.danger {
   background: #fecaca;
-  color: #991b1b;
+  color: var(--c-danger);
 }
 
 .stock-summary {
@@ -330,22 +330,22 @@ const getSummaryCardClass = () => {
 
 .summary-card.primary {
   border-color: #bfdbfe;
-  background: #eff6ff;
+  background: var(--accent-soft);
 }
 
 .summary-card.success-card {
-  border-color: #a7f3d0;
-  background: #d1fae5;
+  border-color: var(--c-success);
+  background: var(--success-bg);
 }
 
 .summary-card.warning-card {
   border-color: #fed7aa;
-  background: #fffbeb;
+  background: var(--warning-bg);
 }
 
 .summary-card.danger-card {
-  border-color: #fecaca;
-  background: #fef2f2;
+  border-color: var(--c-danger);
+  background: var(--danger-bg);
 }
 
 .summary-label {
@@ -397,7 +397,7 @@ const getSummaryCardClass = () => {
 
 .info-value.total-value {
   font-size: 1.125rem;
-  color: #2563eb;
+  color: var(--c-info);
   font-weight: 700;
 }
 

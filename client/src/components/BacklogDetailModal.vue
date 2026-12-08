@@ -130,7 +130,7 @@ const formatDate = (dateString) => {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(3, 7, 20, 0.7);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -240,17 +240,17 @@ const formatDate = (dateString) => {
 
 .priority-badge.high {
   background: #fecaca;
-  color: #991b1b;
+  color: var(--c-danger);
 }
 
 .priority-badge.medium {
-  background: #fed7aa;
-  color: #92400e;
+  background: var(--warning-bg);
+  color: var(--c-warning);
 }
 
 .priority-badge.low {
-  background: #dbeafe;
-  color: #1e40af;
+  background: var(--info-bg);
+  color: var(--c-info);
 }
 
 .shortage-summary {
@@ -267,13 +267,13 @@ const formatDate = (dateString) => {
 }
 
 .summary-card.danger {
-  border-color: #fecaca;
-  background: #fef2f2;
+  border-color: var(--c-danger);
+  background: var(--danger-bg);
 }
 
 .summary-card.warning {
   border-color: #fed7aa;
-  background: #fffbeb;
+  background: var(--warning-bg);
 }
 
 .summary-label {
@@ -292,11 +292,11 @@ const formatDate = (dateString) => {
 }
 
 .summary-card.danger .summary-value {
-  color: #dc2626;
+  color: var(--c-danger);
 }
 
 .summary-card.warning .summary-value {
-  color: #f59e0b;
+  color: var(--c-warning);
 }
 
 .info-grid {
@@ -328,7 +328,7 @@ const formatDate = (dateString) => {
 .info-value.order-id,
 .info-value.sku {
   font-family: 'Monaco', 'Courier New', monospace;
-  color: #2563eb;
+  color: var(--c-info);
 }
 
 .modal-footer {

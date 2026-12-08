@@ -106,7 +106,7 @@ export default {
   border-bottom: 1px solid var(--border);
   padding: 0.75rem 0;
   position: sticky;
-  top: 70px;
+  top: 72px;
   z-index: 90;
 }
 
@@ -158,7 +158,7 @@ export default {
 
 .filter-select:focus {
   outline: none;
-  border-color: #3b82f6;
+  border-color: var(--accent);
   box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
 }
 
