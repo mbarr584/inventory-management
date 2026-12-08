@@ -424,6 +424,10 @@ export default {
 
   // Product Names
   productNames: {
+    "Oil Filter Cartridge": "オイルフィルターカートリッジ",
+    "Electric Motor 5HP": "電動モーター5HP",
+    "Pressure Relief Valve": "圧力逃がし弁",
+    "Industrial Widget Type A": "産業用ウィジェットA型",
     "Single Layer PCB Assembly": "単層PCB組立",
     "Dual Layer PCB Assembly": "二層PCB組立",
     "Multi Layer PCB Assembly": "多層PCB組立",
