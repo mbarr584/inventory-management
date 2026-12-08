@@ -44,7 +44,7 @@
             to="/reports"
             :class="{ active: $route.path === '/reports' }"
           >
-            Reports
+            {{ t("nav.reports") }}
           </router-link>
         </nav>
         <LanguageSwitcher />
@@ -54,7 +54,7 @@
           :aria-pressed="theme === 'dark'"
           @click="toggleTheme"
         >
-          {{ theme === "dark" ? "Light mode" : "Dark mode" }}
+          {{ theme === "dark" ? t("nav.lightMode") : t("nav.darkMode") }}
         </button>
         <ProfileMenu
           @show-profile-details="showProfileDetails = true"
