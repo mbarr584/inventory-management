@@ -85,7 +85,7 @@
               <!-- Left: Donut Chart -->
               <div class="order-health-chart">
                 <svg viewBox="0 0 200 200" class="donut-svg-compact">
-                  <circle cx="100" cy="100" r="65" fill="none" stroke="#e2e8f0" stroke-width="25"/>
+                  <circle cx="100" cy="100" r="65" fill="none" stroke="var(--border-strong)" stroke-width="25"/>
                   <circle cx="100" cy="100" r="65" fill="none" stroke="#10b981" stroke-width="25"
                     :stroke-dasharray="`${getCircleSegment(statusData.delivered)} 408`"
                     stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
@@ -409,7 +409,7 @@ export default {
       const categoryMap = {}
 
       // Use a single neutral slate/gray color for all categories
-      const singleColor = '#64748b' // Neutral slate gray color
+      const singleColor = '#94a3b8' // Neutral slate gray color
 
       // Get SKUs from orders in the filtered time period
       const orderedSkus = new Set()
@@ -801,7 +801,8 @@ export default {
 
 .kpi-progress {
   height: 100%;
-  background: #3b82f6;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   border-radius: 3px;
   transition: width 0.6s ease;
 }
@@ -942,15 +943,15 @@ export default {
 }
 
 .metric-good {
-  color: #10b981;
+  color: var(--c-success);
 }
 
 .metric-warning {
-  color: #f59e0b;
+  color: var(--c-warning);
 }
 
 .metric-bad {
-  color: #ef4444;
+  color: var(--c-danger);
 }
 
 .horizontal-bar-chart {
@@ -1010,7 +1011,7 @@ export default {
   justify-content: space-between;
   padding-right: 1rem;
   font-size: 0.75rem;
-  color: #94a3b8;
+  color: var(--text-muted);
   border-right: 1px solid var(--border);
 }
 
@@ -1044,11 +1045,12 @@ export default {
   width: 100%;
   max-width: 60px;
   min-height: 8px;
-  background: #3b82f6;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   border-radius: 6px 6px 0 0;
   transition: all 0.3s ease;
   cursor: pointer;
-  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.35);
 }
 
 .line-bar.empty-bar {
@@ -1058,7 +1060,8 @@ export default {
 }
 
 .line-bar:hover {
-  background: #2563eb;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   transform: scaleY(1.05);
 }
 
@@ -1077,7 +1080,7 @@ export default {
 .no-data {
   padding: 2rem;
   text-align: center;
-  color: #94a3b8;
+  color: var(--text-muted);
   font-size: 0.875rem;
 }
 
@@ -1093,12 +1096,12 @@ export default {
 .success-icon {
   width: 48px;
   height: 48px;
-  color: #10b981;
+  color: var(--c-success);
 }
 
 .no-backlog-text {
   font-size: 1.125rem;
-  color: #10b981;
+  color: var(--c-success);
   font-weight: 600;
   margin: 0;
 }
@@ -1109,7 +1112,7 @@ export default {
 }
 
 .clickable-row:hover {
-  background: #eff6ff !important;
+  background: var(--accent-soft) !important;
 }
 
 /* Tasks Card Styles */
@@ -1138,13 +1141,13 @@ export default {
 
 .task-input:focus {
   outline: none;
-  border-color: #667eea;
+  border-color: var(--accent);
 }
 
 .task-add-btn {
   padding: 0.75rem 1.5rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   border: none;
   border-radius: 8px;
   font-weight: 600;
@@ -1196,14 +1199,14 @@ export default {
 
 .task-item.completed .task-text {
   text-decoration: line-through;
-  color: #94a3b8;
+  color: var(--text-muted);
 }
 
 .task-checkbox {
   width: 20px;
   height: 20px;
   cursor: pointer;
-  accent-color: #667eea;
+  accent-color: var(--accent);
 }
 
 .task-text {
@@ -1218,7 +1221,7 @@ export default {
   width: 28px;
   height: 28px;
   background: #ef4444;
-  color: white;
+  color: var(--accent-text);
   border: none;
   border-radius: 6px;
   font-size: 1.25rem;
@@ -1248,19 +1251,21 @@ export default {
 }
 
 .po-button.create {
-  background: #3b82f6;
-  color: white;
+  background: var(--accent-grad);
+  color: var(--accent-text);
+  color: var(--accent-text);
 }
 
 .po-button.create:hover {
-  background: #2563eb;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   transform: translateY(-1px);
-  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.35);
 }
 
 .po-button.view {
   background: var(--text-muted);
-  color: white;
+  color: var(--accent-text);
 }
 
 .po-button.view:hover {

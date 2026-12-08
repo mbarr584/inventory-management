@@ -285,7 +285,7 @@ export default {
 
 .items-summary {
   cursor: pointer;
-  color: #3b82f6;
+  color: var(--c-info);
   font-weight: 500;
   list-style: none;
   user-select: none;
@@ -309,7 +309,7 @@ export default {
 }
 
 .items-summary:hover {
-  color: #2563eb;
+  color: var(--c-info);
   text-decoration: underline;
 }
 
@@ -355,7 +355,7 @@ export default {
 .no-submitted-orders {
   padding: 2rem;
   text-align: center;
-  color: #64748b;
+  color: var(--text-muted);
   font-size: 0.938rem;
 }
 </style>

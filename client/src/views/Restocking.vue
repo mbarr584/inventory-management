@@ -188,27 +188,28 @@ export default {
 
 .budget-label {
   font-weight: 600;
-  color: #475569;
+  color: var(--text-3);
   font-size: 0.875rem;
   white-space: nowrap;
 }
 
 .budget-slider {
   flex: 1;
-  accent-color: #2563eb;
+  accent-color: var(--accent);
 }
 
 .budget-value {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--text-strong);
   min-width: 100px;
   text-align: right;
 }
 
 .place-order-btn {
-  background: #2563eb;
-  color: white;
+  background: var(--accent-grad);
+  color: var(--accent-text);
+  color: var(--accent-text);
   border: none;
   padding: 0.5rem 1.25rem;
   border-radius: 6px;
@@ -219,25 +220,26 @@ export default {
 }
 
 .place-order-btn:hover:not(:disabled) {
-  background: #1d4ed8;
+  filter: brightness(1.08);
+  transform: translateY(-1px);
 }
 
 .place-order-btn:disabled {
-  background: #93c5fd;
+  opacity: 0.45;
   cursor: not-allowed;
 }
 
 .no-recommendations {
   padding: 2rem;
   text-align: center;
-  color: #64748b;
+  color: var(--text-muted);
   font-size: 0.938rem;
 }
 
 .success-banner {
-  background: #ecfdf5;
-  border: 1px solid #a7f3d0;
-  color: #065f46;
+  background: var(--success-bg);
+  border: 1px solid var(--c-success);
+  color: var(--c-success);
   padding: 1rem;
   border-radius: 8px;
   margin: 1rem 0;
@@ -246,7 +248,7 @@ export default {
 
 .inline-loading {
   font-size: 0.813rem;
-  color: #64748b;
+  color: var(--text-muted);
   font-weight: 500;
 }
 

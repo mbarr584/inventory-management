@@ -501,11 +501,11 @@ export default {
 }
 
 .stat-change.positive {
-  color: #059669;
+  color: var(--c-success);
 }
 
 .stat-change.negative {
-  color: #dc2626;
+  color: var(--c-danger);
 }
 
 .change-icon {
@@ -555,11 +555,11 @@ export default {
 }
 
 .cost-card {
-  border-left: 4px solid #ef4444;
+  border-left: 4px solid var(--c-danger);
 }
 
 .profit-card {
-  border-left: 4px solid #3b82f6;
+  border-left: 4px solid var(--accent);
 }
 
 .stat-meta {
@@ -625,7 +625,7 @@ export default {
   justify-content: space-between;
   padding-right: 1rem;
   font-size: 0.75rem;
-  color: #94a3b8;
+  color: var(--text-muted);
   border-right: 1px solid var(--border);
 }
 
@@ -723,7 +723,7 @@ export default {
 
 .category-amount {
   font-weight: 700;
-  color: #2563eb;
+  color: var(--c-info);
   font-size: 1.125rem;
 }
 
@@ -757,11 +757,11 @@ export default {
 }
 
 .change.positive {
-  color: #059669;
+  color: var(--c-success);
 }
 
 .change.negative {
-  color: #dc2626;
+  color: var(--c-danger);
 }
 
 .transactions-card {
@@ -817,7 +817,7 @@ export default {
 }
 
 .transactions-table tbody tr.clickable-row:hover {
-  background: #eff6ff;
+  background: var(--accent-soft);
 }
 
 .transaction-id {

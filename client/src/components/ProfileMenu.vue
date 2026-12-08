@@ -142,8 +142,8 @@ const handleLogout = () => {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
-  color: white;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -192,7 +192,7 @@ const handleLogout = () => {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  background: var(--accent-grad);
   color: white;
   display: flex;
   align-items: center;
@@ -256,20 +256,21 @@ const handleLogout = () => {
 }
 
 .dropdown-item.logout {
-  color: #dc2626;
+  color: var(--c-danger);
 }
 
 .dropdown-item.logout svg {
-  color: #dc2626;
+  color: var(--c-danger);
 }
 
 .dropdown-item.logout:hover {
-  background: #fef2f2;
+  background: var(--danger-bg);
 }
 
 .task-badge {
   margin-left: auto;
-  background: #2563eb;
+  background: var(--accent-grad);
+  color: var(--accent-text);
   color: white;
   font-size: 0.75rem;
   font-weight: 600;
